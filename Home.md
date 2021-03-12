@@ -1,1 +1,1 @@
-Welcome to the Lanchat wiki!
+API and Lanchat.Core docs.
