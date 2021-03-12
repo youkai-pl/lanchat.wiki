@@ -260,3 +260,63 @@
         </td>
     </tr>
 </table>
+
+## Extended
+<table>
+   <tr>
+      <th>
+         Type
+      </th>
+      <th>
+         Keys
+      </th>
+      <th>
+         Description
+      </th>
+      <th>
+         Example
+      </th>
+   </tr>
+   <tr>
+      <td>
+         FileTransferControl
+      </td>
+      <td>
+         <ul>
+            <li>
+               RequestStatus (enum)
+               <ul>
+                  <li>Sending</li>
+                  <li>Accepted</li>
+                  <li>Rejected</li>
+                  <li>Errored</li>
+                  <li>Canceled</li>
+               </ul>
+            </li>
+            <li>FileName</li>
+            <li>Parts</li>
+         </ul>
+      </td>
+      <td>
+         *Sending* status indicates a request to retrieve a file. Parts key have to contain parts count of the file beign send. Other statuses are used to control the ongoing file exchange. 
+      </td>
+      <td>
+      </td>
+   </tr>
+   <tr>
+      <td>
+         FilePart
+      </td>
+      <td>
+         <ul>
+            <li>Data</li>
+            <li>Last</li>
+         </ul>
+      </td>
+      <td>
+         *Data* is encrypted file chunk. *Last* indicates that the current part is the last. 
+      </td>
+      <td>      
+      </td>
+   </tr>
+</table>
