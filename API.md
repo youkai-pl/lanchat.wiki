@@ -17,12 +17,6 @@ After connecting to the TCP server or detecting an incoming connection on the se
 Before disconnection caused by block or disconnect command node should send *Goodbye* message.
 This prevents automatic reconnection.
 
-## Encryption
-
-Messages are encrypted with **256-bit AES** key. 
-During exchange AES key info is converted to **base64** encrypted with **2048-bit RSA**. 
-RSA public key comes in handshake.
-
 ## Data exchange
 
 All packets contains jsons with two keys in root (*Type*, *Data*) and multiple keys in *Data* key.
