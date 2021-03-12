@@ -1,5 +1,6 @@
 * [Home](https://github.com/tofudd/lanchat/wiki)
 * [API](https://github.com/tofudd/lanchat/wiki/API)
   * [Encryption](https://github.com/tofudd/lanchat/wiki/Encryption)
+  * [Data formatting](https://github.com/tofudd/lanchat/wiki/Data-formatting)
   * [Data types](https://github.com/tofudd/lanchat/wiki/Data-types)
 * [Lanchat.Core](https://github.com/tofudd/lanchat/wiki/Lanchat.Core)
