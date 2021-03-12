@@ -1,9 +1,14 @@
-# Lanchat 2.1 API
+## Data formatting
+* JSON
+* UTF-8
 
-Lanchat uses JSON formatting and UTF-8 encoding to transfer data.
+Json packets contains two keys in root: 
+* Type - string indicating received data type
+* Data - string or second json of specific type
+
+[see: Data types](https://github.com/tofudd/lanchat/wiki/Data-types)
 
 ## Connecting
-
 Each node should start a TCP server and handle multiple TCP clients.
 
 After connecting to the TCP server or detecting an incoming connection on the server side:
@@ -13,10 +18,5 @@ After connecting to the TCP server or detecting an incoming connection on the se
 3. Send *NodesList*.
 
 ## Disconnecting
-
 Before disconnection caused by block or disconnect command node should send *Goodbye* message.
 This prevents automatic reconnection.
-
-## Data exchange
-
-All packets contains jsons with two keys in root (*Type*, *Data*) and multiple keys in *Data* key.
