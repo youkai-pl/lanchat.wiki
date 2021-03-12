@@ -4,4 +4,5 @@
   * [Encryption](https://github.com/tofudd/lanchat/wiki/Encryption)
   * [Data formatting](https://github.com/tofudd/lanchat/wiki/Data-formatting)
   * [Data types](https://github.com/tofudd/lanchat/wiki/Data-types)
+  * [Broadcasting](https://github.com/tofudd/lanchat/wiki/Broadcasting)
 * [Lanchat.Core](https://github.com/tofudd/lanchat/wiki/Lanchat.Core)
