@@ -1,7 +1,4 @@
-* [Home][home]
-* [API][api]
-  * [Data types][data-types]
-
-[home]: https://github.com/tofudd/lanchat/wiki
-[api]: https://github.com/tofudd/lanchat/wiki/API
-[data-types]: https://github.com/tofudd/lanchat/wiki/Data-types
+* [Home](https://github.com/tofudd/lanchat/wiki)
+* [API](https://github.com/tofudd/lanchat/wiki/API)
+  * [Encryption](https://github.com/tofudd/lanchat/wiki/Encryption)
+  * [Data types](https://github.com/tofudd/lanchat/wiki/Data-types)
