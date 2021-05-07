@@ -1,1 +1,0 @@
-Lanchat uses simple JSON based API. The API version is the same as the Lanchat.Core version. Specification is separated into *Basic* and *Extended*. *Extended* specification describes features like file sharing. Implementations should cover all features of *Basic* specification.
